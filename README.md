@@ -25,7 +25,7 @@ Everything below runs without the floor. See [Try it yourself](#try-it-yourself)
 
 The floor is a grid of 8 × 8-pixel LED tiles chained to small network
 controllers. The only software that could drive it was the vendor's Windows
-application, Ledset, and watching it fail at events set the requirements:
+application, Ledset, and watching it fail set the requirements:
 
 - **It goes black between loops.** Ledset sends two all-black frames (~210 ms)
   at every clip boundary. On a dance floor that is a visible flash every loop.
